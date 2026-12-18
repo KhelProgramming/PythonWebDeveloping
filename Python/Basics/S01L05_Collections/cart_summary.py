@@ -15,3 +15,12 @@ print("Has cheese?", "cheese" in prices)
 # or maybe you can add something like
 print("Has cheese?", prices.get("cheese"))
 print("Box size: ", dims[0], "x", dims[1])
+
+stocks: dict[str, int] = {
+    "milk": 10,
+    "eggs": 5,
+    "bread": 2
+}
+
+print(stocks)
+print(stocks.get("milk"), stocks.get("eggs"), stocks.get("bread"))
