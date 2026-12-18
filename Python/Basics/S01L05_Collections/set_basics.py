@@ -14,3 +14,12 @@ print(numbers)
 print(len(numbers))
 
 print(3 in numbers)
+
+a = {1, 2, 3}
+b = {3, 4, 5}
+
+print(a | b)
+print(a & b)
+
+tags = ["new", "sale", "new", "hot", "sale"]
+print((set(tags)))
