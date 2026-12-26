@@ -5,4 +5,3 @@ print(average([4, 6]))
 # 5
 print(average([]))
 # zero error
-
